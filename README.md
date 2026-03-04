@@ -1,24 +1,27 @@
 # Hey, I'm Mohit 👋
 
-I'm a product-minded engineer who builds AI-powered software. ME + Math student at the University of Alabama. Co-founded a startup. Raised $20K. Now building tools I wish existed.
+I'm a mechanical engineering + math student at the University of Alabama who builds AI-powered software products.
 
-## What I've shipped
+### What I've shipped
 
-### [Hannibal](https://github.com/mohitmujawdiya/hannibal) — AI Product Management Platform
-"Cursor for PMs" — an AI co-pilot that assists through the entire product lifecycle. PMs generate PRDs, RICE-scored feature trees, interactive roadmaps, personas, and competitor analyses through AI tool-calling in a three-panel workspace.
+🧠 **[Hannibal](https://hannibal-gamma.vercel.app/demo)** — AI Product Management Platform
+<br>&nbsp;&nbsp;&nbsp;&nbsp;"Cursor for PMs" — generates PRDs, feature trees, RICE priorities, personas, and roadmaps through AI tool-calling in a three-panel workspace.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Next.js 16 · React 19 · tRPC · PostgreSQL · GPT-4o · [Live Demo](https://hannibal-gamma.vercel.app/demo) · [Code](https://github.com/mohitmujawdiya/hannibal)
 
-**Stack:** Next.js 16 · React 19 · tRPC · PostgreSQL/Prisma · Vercel AI SDK · GPT-4o · Tavily · Zustand
+💰 **[Artha](https://github.com/mohitmujawdiya/artha)** — AI Financial Wellness App
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Detects invisible spending patterns (payday splurging, subscription creep, impulse buying) and delivers insights through story-first UX — swipeable cards, scrollable timelines, voice AI coaching.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Next.js 16 · Plaid API · OpenAI Realtime Voice · Neon PostgreSQL · Drizzle ORM
 
-### [Artha](https://github.com/mohitmujawdiya/artha) — AI Financial Wellness App
-Your financial story, told forward. Most fintech apps assume financial literacy their users lack. Artha detects invisible spending patterns and delivers insights through swipeable cards and scrollable stories — not dashboards.
+⚔️ **[Delibero](https://github.com/mohitmujawdiya/delibero)** — AI Strategic Debate Platform
+<br>&nbsp;&nbsp;&nbsp;&nbsp;4 AI expert personas (CEO, CFO, CTO, VP Product) adversarially debate your business questions with evidence auditing and constraint criticism.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Next.js 15 · GPT-4o · Claude 3.5 Sonnet · SSE Streaming · Vercel Edge Runtime
 
-**Stack:** Next.js 16 · Plaid API · OpenAI Realtime Voice · Neon PostgreSQL/Drizzle · Framer Motion
+### Background
 
-### [Delibero](https://github.com/mohitmujawdiya/delibero) — AI Strategic Debate Platform
-4 AI personas (CEO, CFO, CTO, Product) adversarially debate your business questions. Multi-stage reasoning: generation → evidence audit → cross-examination → constraint criticism → synthesis.
+Before building software, I co-founded **Cruzo** (a ridesharing startup) — 200+ user interviews, $20K raised, and a lot of lessons about what users actually want. That experience is why I build products the way I do: start with the problem, talk to users, then write code.
 
-**Stack:** Next.js 15 · GPT-4o / Claude 3.5 Sonnet · SSE streaming · Edge Runtime
+Engineering gives me systems thinking. Startups gave me customer empathy. Building three apps from zero gave me opinions about what makes products work.
 
-## Quick links
-- 📧 mmujawdiya@crimson.ua.edu
-- 💼 [LinkedIn](https://www.linkedin.com/in/mohitmujawdiya)
+### Let's talk
+
+📬 mmujawdiya@crimson.ua.edu · [LinkedIn](https://www.linkedin.com/in/mohitmujawdiya/)
